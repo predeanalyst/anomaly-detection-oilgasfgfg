@@ -1,0 +1,68 @@
+# Environment Variables Template
+# Copy this file to .env and fill in your actual values
+
+# SAP Configuration
+SAP_SERVER=your-sap-server.com
+SAP_CLIENT=100
+SAP_SYSTEM_NUMBER=00
+SAP_USER=your-username
+SAP_PASSWORD=your-password
+SAP_LANGUAGE=EN
+
+# Database Configuration
+DB_TYPE=mongodb
+DB_HOST=localhost
+DB_PORT=27017
+DB_NAME=anomaly_detection
+DB_USER=admin
+DB_PASSWORD=password
+
+# Cloud Storage (AWS)
+AWS_ACCESS_KEY_ID=your-access-key
+AWS_SECRET_ACCESS_KEY=your-secret-key
+AWS_REGION=us-east-1
+AWS_BUCKET=anomaly-detection-models
+
+# Cloud Storage (GCP)
+GCP_PROJECT_ID=your-project-id
+GCP_BUCKET=anomaly-detection-models
+GCP_CREDENTIALS_PATH=/path/to/credentials.json
+
+# Cloud Storage (Azure)
+AZURE_STORAGE_ACCOUNT=your-storage-account
+AZURE_STORAGE_KEY=your-storage-key
+AZURE_CONTAINER=anomaly-detection-models
+
+# API Configuration
+API_HOST=0.0.0.0
+API_PORT=8000
+API_SECRET_KEY=your-secret-key-here
+
+# Dashboard Configuration
+DASHBOARD_PORT=8501
+DASHBOARD_REFRESH_RATE=5
+
+# Monitoring & Logging
+LOG_LEVEL=INFO
+WANDB_API_KEY=your-wandb-api-key
+TENSORBOARD_LOG_DIR=runs/
+
+# Model Configuration
+MODEL_PATH=models/lstm_autoencoder.pth
+THRESHOLD_PERCENTILE=95
+
+# Email Alerts (Optional)
+SMTP_SERVER=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=your-email@gmail.com
+SMTP_PASSWORD=your-app-password
+ALERT_RECIPIENTS=admin@company.com,maintenance@company.com
+
+# Slack Alerts (Optional)
+SLACK_WEBHOOK_URL=https://hooks.slack.com/services/YOUR/WEBHOOK/URL
+SLACK_CHANNEL=#anomaly-alerts
+
+# Performance Settings
+USE_GPU=true
+NUM_WORKERS=4
+CUDA_VISIBLE_DEVICES=0
